@@ -1,0 +1,5 @@
+{
+  "name": "Gestor de Materiales Almacén",
+  "description": "Aplicación para la gestión de solicitudes de material a almacén con panel de control para materialistas y formulario público.",
+  "requestFramePermissions": []
+}
